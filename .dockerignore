@@ -1,0 +1,5 @@
+./migrations/
+target/
+.git
+.idea
+.env
